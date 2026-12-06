@@ -47,9 +47,9 @@
                 <img src="./assets/smaller.jpg" class="profile-photo">
             </div>
             <h2>About Me:</h2>
-            <p>I'm a Full-Stack Software Engineer at CareMetx, a company focused on bringing doctors, patients, and specialty pharmacies or services together. I work on the Non-Dispensing Pharmacy platform and am aiming to manage scaling and increase the integration of the services and microservices that comprise the platform with the rest of business logic and systems. To do this we're adopting a number of cloud based technologies and converting from a message based architecture to event streaming and leveraging certain AI models or machine learning.</p>
-            <p>I'm also a proud father and spend as much time as I can taking care of my family. We're always exploring, learning, and going on adventures together!</p>
-            <p>As a hobby I also enjoy a number of games of different types; from boardgames to videogames, card games to ttrpgs</p>
+            <p>I'm a Senior Software Engineer with more than ten years of experience, most of it in regulated healthcare and insurance. Most recently I was at CareMetx, a company focused on bringing doctors, patients, and specialty pharmacies together. I worked on provider and payer-facing systems: prescription intake, prior authorization, benefit verification, and the event-driven integration between those services and the rest of the business.</p>
+            <p>I'm also a proud father, and I spent the summer of 2026 as the primary caregiver for my son. He started kindergarten in August, and I'm now looking for my next full-time role. We're always exploring, learning, and going on adventures together!</p>
+            <p>As a hobby I also enjoy a number of games of different types; from boardgames to videogames, card games to TTRPGs</p>
         </div>
 
     </section>
@@ -58,7 +58,7 @@
             <h2>Resume</h2>
             <div class="resume-body">
                 <header>
-                    <h2 class="resume-title">Software Engineer</h2>
+                    <h2 class="resume-title">Senior Software Engineer</h2>
                     <p>
                         <a href="https://www.linkedin.com/in/Maostrander">
                             <span class="icon icon--linkedin">
@@ -74,6 +74,10 @@
                         </a>
                     </p>
                 </header>
+                <section class="resume-profile">
+                    <h2 class="resume-profile-title">Profile</h2>
+                    <p>Senior software engineer with more than ten years across mobile, backend, cloud, and front-end work in regulated healthcare and insurance. Deepest in C#/.NET, Entity Framework, and SQL Server, with production AWS (Lambda, Fargate, Terraform, CircleCI), Kafka-based integration, and Angular, React, and Vue front ends. Hands-on with agentic engineering workflows: Claude Code, Copilot agent mode, and MCP servers used to automate PR review, dependency upgrades, legacy debugging, and observability tooling.</p>
+                </section>
                 <section class="resume-education">
                     <h2 class="resume-education-title">Education</h2>
                     <div>
@@ -94,17 +98,26 @@
                         <p class="experience-header">
                             <span class="experience-company">CareMetx</span>
                             <span class="experience-position">Software Engineer</span>
-                            <span class="experience-duration">(2023 - Present)</span>
+                            <span class="experience-duration">(2023 - 2026)</span>
                         </p>
                         <ul class="experience-highlights">
-                            <li>Worked on E2E testing to faciliate a migration from on prem servers into AWS</li>
-                            <li>Coordinated Onboarding efforts and documented the process for future team members</li>
+                            <li>First engineer hired onto the Operations Portal team, joining immediately after the application moved from a single bare-metal server into AWS, and tasked specifically with modernization</li>
+                            <li>Instrumented it with Dynatrace and aggregated logging, replaced the worst LINQ with tuned stored procedures, added targeted indexes, and removed an auto-firing page-load query. Page load dropped from roughly 30 seconds to 4 or 5 seconds and database deadlocks fell from several per user per day to occasional, holding through a Super Bowl ad campaign traffic surge</li>
+                            <li>Designed consumer group and partition strategies for Digital Destination, a multi-client prescription intake and fulfillment platform, determining which workloads could scale across parallel consumers and which required single-partition processing to guarantee ordering</li>
+                            <li>Integrated the Operations Portal into the Kafka event ecosystem, evaluating KSQL for in-stream transformation before settling on producing to a topic with separate AWS Lambda consumers transforming data for each listening service</li>
+                            <li>Maintained and supported legacy C# applications on the .NET Framework, including ASP.NET MVC with Razor views, JQuery, and Ajax, while migrating portable functionality into AWS Lambda microservices</li>
+                            <li>Implemented and maintained AWS infrastructure, CI/CD pipelines, and monitoring using Terraform, CircleCI, and Dynatrace</li>
+                            <li>Adopted Claude Code and GitHub Copilot agentic workflows across the team: agents handled simple stories and dependency upgrades, and enforced review requirements with automatic feedback on every PR</li>
+                            <li>Used Claude Code to debug legacy .NET systems, tracing errors from obscure logs and reverse-engineering the responsible LINQ queries from extracted SQL Server query plans</li>
+                            <li>Led an initiative to build MCP servers connecting Claude Code to Dynatrace, so production logs could be queried directly from the agent</li>
+                            <li>Worked on E2E testing to facilitate a migration from on prem servers into AWS</li>
+                            <li>Coordinated onboarding efforts and documented the process for future team members</li>
                         </ul>
                     </article>
                     <article class="experience">
                         <p class="experience-header">
                             <span class="experience-company">National General</span>
-                            <span class="experience-position">Software Engineer Lead Cons.</span>
+                            <span class="experience-position">Software Engineer Lead Consultant</span>
                             <span class="experience-duration">(2019 - 2023)</span>
                         </p>
                         <ul class="experience-highlights">
@@ -161,48 +174,61 @@
                 <section class="resume-skills">
                     <h2 class="resume-skills-title">Skills</h2>
                     <ul class="skills-tech">
+                        <li>C#</li>
+                        <li>.NET Core</li>
+                        <li>.NET Framework</li>
+                        <li>ASP.NET MVC</li>
+                        <li>Entity Framework</li>
+                        <li>SQL</li>
+                        <li>PostgreSQL</li>
+                        <li>Claude / Agentic AI</li>
+                        <li>MCP</li>
+                        <li>GitHub Copilot</li>
+                        <li>AWS</li>
+                        <li>Kafka</li>
+                        <li>Terraform</li>
+                        <li>Docker</li>
+                        <li>CircleCI</li>
+                        <li>Dynatrace</li>
+                        <li>Angular</li>
+                        <li>React</li>
+                        <li>Vue</li>
+                        <li>TypeScript</li>
                         <li>JavaScript</li>
                         <li>Node.js</li>
+                        <li>Express</li>
+                        <li>Blazor</li>
                         <li>HTML5</li>
                         <li>CSS3</li>
-                        <li>Angular</li>
                         <li>SCSS/Sass</li>
-                        <li>C#</li>
-                        <li>Blazor</li>
-                        <li>Vue</li>
+                        <li>REST</li>
                         <li>SignalR</li>
-                        <li>Docker</li>
+                        <li>FHIR</li>
                         <li>Dialogflow</li>
-                        <li>AWS</li>
-                        <li>Ionic</li>
-                        <li>Git</li>
                         <li>GCP</li>
-                        <li>Google Play</li>
-                        <li>Apple Store</li>
-                        <li>React</li>
-                        <li>TFS</li>
-                        <li>Express</li>
-                        <li>JQuery</li>
+                        <li>Azure/ADO</li>
+                        <li>Git</li>
+                        <li>TDD</li>
                         <li>Jasmine</li>
-                        <li>SQL</li>
-                        <li>Python</li>
+                        <li>Mocha/Chai</li>
                         <li>SonarQube</li>
                         <li>Jenkins</li>
-                        <li>PostgreSQL</li>
-                        <li>Agile</li>
-                        <li>Mocha/Chai</li>
-                        <li>TDD</li>
-                        <li>Jira</li>
-                        <li>Scrum</li>
-                        <li>Azure/ADO</li>
-                        <li>REST</li>
                         <li>Postman</li>
-                        <li>Google Analytics</li> 
-                        <li>Progressive Web Apps</li> 
-                        <li>XCode</li>
+                        <li>Jira</li>
+                        <li>Agile</li>
+                        <li>Scrum</li>
+                        <li>Ionic</li>
                         <li>Cordova</li>
-                        <li>Matlab</li>
+                        <li>Progressive Web Apps</li>
+                        <li>Google Play</li>
+                        <li>Apple Store</li>
+                        <li>XCode</li>
+                        <li>JQuery</li>
                         <li>Webpack</li>
+                        <li>TFS</li>
+                        <li>Google Analytics</li>
+                        <li>Python</li>
+                        <li>Matlab</li>
                     </ul>
                 </section>
             </div>
